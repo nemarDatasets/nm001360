@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Catherine M. McMahon",
     "Ronny K. Ibrahim",
@@ -17,8 +17,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://zenodo.org/records/5131658",
       "DOI": "10.5061/dryad.sh565",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.sh565",
       "Version": "1"
     }
   ],

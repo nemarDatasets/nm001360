@@ -2,7 +2,7 @@
 
 ## Overview
 
-Whole-head continuous 1000 Hz 160-channel axial gradiometer magnetoencephalography (MEG; `KIT-Macquarie MEG160`, Kanazawa Institute of Technology, 50 mm baseline coaxial first-order gradiometers, `0.03–200 Hz` acquisition bandpass) recorded during monaural pure-tone auditory stimulation (`500`, `1000`, `2000`, and `4000 Hz` tones at `70 dB SPL` via insert tube phones) across 10 normal-hearing control participants (`sub-ctrl01`–`sub-ctrl10`, baseline session `ses-01`, `task-auditorytones` `run-01` and `run-02`) and 12 chronic bilateral tinnitus participants (`sub-tinn01`–`sub-tinn12`, longitudinal sessions `ses-01`–`ses-05` at baseline and weeks 5, 10, 20, and 30 of a 30-week acoustic tinnitus treatment program, `task-rightear` and `task-leftear`), converted from Yokogawa/KIT `.con` archives in Dryad/Zenodo record `5131658` (`doi:10.5061/dryad.sh565`, `CC0-1.0`; McMahon et al., 2016, *PLOS ONE*).
+Whole-head continuous 1000 Hz 160-channel axial gradiometer magnetoencephalography (MEG; `KIT-Macquarie MEG160`, Kanazawa Institute of Technology, 50 mm baseline coaxial first-order gradiometers, `0.03–200 Hz` acquisition bandpass) recorded during monaural pure-tone auditory stimulation (`500`, `1000`, `2000`, and `4000 Hz` tones at `70 dB SPL` via insert tube phones) across 10 normal-hearing control participants (`sub-ctrl01`–`sub-ctrl10`, baseline session `ses-01`, `task-auditorytones` `run-01` and `run-02`) and 12 chronic bilateral tinnitus participants (`sub-tinn01`–`sub-tinn12`, longitudinal sessions `ses-01`–`ses-05` at baseline and weeks 5, 10, 20, and 30 of a 30-week acoustic tinnitus treatment program, `task-rightear` and `task-leftear`), converted from Yokogawa/KIT `.con` archives in Dryad record `10.5061/dryad.sh565` (`doi:10.5061/dryad.sh565`, `CC0-1.0`; McMahon et al., 2016, *PLOS ONE*).
 
 ## Subset Scope, De-Identification, and Format Conversion Rationale
 
@@ -11,7 +11,7 @@ All 136 raw Yokogawa `.con` MEG recordings deposited across `Control.7z` and `T1
 ## Ethics and Source Links
 
 - **Ethics**: "This study was approved by and conducted under the ethical oversight of the Macquarie University Human Research Ethics Committee (ref: 5200900061). Written informed consent was obtained from all participants prior to testing." (`10.1371/journal.pone.0148828`)
-- **Upstream Dataset**: https://zenodo.org/records/5131658 (`doi:10.5061/dryad.sh565`, `CC0-1.0`)
+- **Upstream Dataset**: https://datadryad.org/dataset/doi:10.5061/dryad.sh565 (`doi:10.5061/dryad.sh565`, `CC0-1.0`)
 - **Companion Article**: https://doi.org/10.1371/journal.pone.0148828
 
 ## Derivatives
