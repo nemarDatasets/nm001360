@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Catherine M. McMahon": {},
+    "Ronny K. Ibrahim": {},
+    "Ankit Mathur": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.sh565",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0148828",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001360",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001360",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Cortical reorganisation during a 30-week tinnitus treatment program",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "198 GB (136 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Magnetoencephalography (MEG) recordings of cortical responses to monaural pure-tone stimulation (500, 1000, 2000 and 4000 Hz at 70 dB SPL) in 10 normal-hearing controls and 12 people with chronic bilateral tinnitus. Tinnitus participants were recorded longitudinally at baseline and at weeks 5, 10, 20 and 30 of a 30-week acoustic tinnitus treatment program, enabling study of treatment-related cortical reorganisation. The data are converted from the original Yokogawa/KIT .con files to header-anonymized BIDS-MEG .fif files, with stimulus events imported from the original event files.",
+  "methods_description": "Whole-head 160-channel axial gradiometer MEG (KIT-Macquarie MEG160, 50 mm baseline first-order gradiometers) was recorded at 1000 Hz with a 0.03-200 Hz acquisition bandpass. Monaural pure tones were delivered through insert tube phones. Controls were recorded at one baseline session, and tinnitus participants across five sessions during treatment. Raw .con files were converted to 32-bit float .fif with header anonymization.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Tinnitus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014012"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "cortical reorganisation"
+    },
+    {
+      "term": "longitudinal treatment"
+    }
+  ],
+  "source_hash": "725617f32dea9b8d90c2b7d64318b27e82899d4fd4f866c2c0c668477f57bbe8"
+}
