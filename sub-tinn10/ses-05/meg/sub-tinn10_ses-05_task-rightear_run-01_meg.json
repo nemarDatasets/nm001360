@@ -1,0 +1,29 @@
+{
+  "TaskName": "rightear",
+  "Manufacturer": "KIT",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": {
+    "SpatialCompensation": {
+      "GradientOrder": 0
+    }
+  },
+  "RecordingDuration": 1514.999,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 160,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 96,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Monaural right-ear pure-tone auditory stimulation (500, 1000, 2000, and 4000 Hz tones at 70 dB SPL via insert tube phone).",
+  "ManufacturersModelName": "KIT-Macquarie MEG160",
+  "InstitutionName": "Macquarie University"
+}

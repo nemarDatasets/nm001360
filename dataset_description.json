@@ -1,0 +1,26 @@
+{
+  "Name": "Data from: Cortical reorganisation during a 30-week tinnitus treatment program",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Catherine M. McMahon",
+    "Ronny K. Ibrahim",
+    "Ankit Mathur"
+  ],
+  "EthicsApprovals": [
+    "This study was approved by and conducted under the ethical oversight of the Macquarie University Human Research Ethics Committee (ref: 5200900061). Written informed consent was obtained from all participants prior to testing."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0148828"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/5131658",
+      "DOI": "10.5061/dryad.sh565",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

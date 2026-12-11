@@ -1,0 +1,35 @@
+{
+  "onset": {
+    "Description": "Pure-tone auditory stimulus or marker onset imported from companion BESA .evt file / KIT trigger channel",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Stimulus presentation duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Trigger code imported from companion .evt file (TriNo) or KIT digital trigger line during monaural 500/1000/2000/4000 Hz pure-tone presentation",
+    "Levels": {
+      "trigger_17": "Auditory stimulus / digital trigger code (trigger_17) recorded during pure-tone MEG block",
+      "trigger_18": "Auditory stimulus / digital trigger code (trigger_18) recorded during pure-tone MEG block",
+      "trigger_19": "Auditory stimulus / digital trigger code (trigger_19) recorded during pure-tone MEG block",
+      "trigger_20": "Auditory stimulus / digital trigger code (trigger_20) recorded during pure-tone MEG block",
+      "trigger_21": "Auditory stimulus / digital trigger code (trigger_21) recorded during pure-tone MEG block",
+      "trigger_22": "Auditory stimulus / digital trigger code (trigger_22) recorded during pure-tone MEG block",
+      "trigger_23": "Auditory stimulus / digital trigger code (trigger_23) recorded during pure-tone MEG block",
+      "trigger_24": "Auditory stimulus / digital trigger code (trigger_24) recorded during pure-tone MEG block",
+      "trigger_25": "Auditory stimulus / digital trigger code (trigger_25) recorded during pure-tone MEG block",
+      "trigger_26": "Auditory stimulus / digital trigger code (trigger_26) recorded during pure-tone MEG block",
+      "trigger_27": "Auditory stimulus / digital trigger code (trigger_27) recorded during pure-tone MEG block",
+      "trigger_28": "Auditory stimulus / digital trigger code (trigger_28) recorded during pure-tone MEG block",
+      "trigger_29": "Auditory stimulus / digital trigger code (trigger_29) recorded during pure-tone MEG block",
+      "trigger_30": "Auditory stimulus / digital trigger code (trigger_30) recorded during pure-tone MEG block",
+      "trigger_31": "Auditory stimulus / digital trigger code (trigger_31) recorded during pure-tone MEG block",
+      "trigger_5": "Auditory stimulus / digital trigger code (trigger_5) recorded during pure-tone MEG block",
+      "trigger_6": "Auditory stimulus / digital trigger code (trigger_6) recorded during pure-tone MEG block"
+    },
+    "LongName": "Event category"
+  }
+}

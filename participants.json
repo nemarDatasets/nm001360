@@ -1,0 +1,12 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "group": {
+    "Description": "Study cohort from McMahon et al. (2016, PLOS ONE)",
+    "Levels": {
+      "control": "Normal-hearing control participant reporting no tinnitus (baseline MEG session)",
+      "tinnitus": "Bilateral chronic tinnitus participant enrolled in 30-week Neuromonics tinnitus treatment program (up to 5 MEG sessions: baseline + weeks 5, 10, 20, 30)"
+    }
+  }
+}

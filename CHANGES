@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-MEG FIF conversion of all 136 continuous 1000 Hz 160-channel KIT-Macquarie MEG160 recordings across 10 control and 12 longitudinal tinnitus participants from Zenodo record 5131658 (doi:10.5061/dryad.sh565).
