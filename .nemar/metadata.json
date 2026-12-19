@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Cortical reorganisation during a 30-week tinnitus treatment program",
-  "description": "Magnetoencephalography (MEG) recordings from normal-hearing controls and participants with chronic bilateral tinnitus, acquired during monaural pure-tone auditory stimulation. Tinnitus participants were scanned longitudinally at baseline and at weeks 5, 10, 20, and 30 of a 30-week acoustic tinnitus treatment program, enabling study of treatment-related cortical reorganisation. The data were converted from the original Dryad deposit of Yokogawa/KIT recordings to BIDS-MEG format.",
-  "methods_description": "Continuous 1000 Hz whole-head MEG was recorded with a 160-channel KIT-Macquarie axial gradiometer system (0.03-200 Hz acquisition bandpass). Stimuli were monaural pure tones at 500, 1000, 2000, and 4000 Hz presented at 70 dB SPL via insert tube phones. Original .con files were converted to header-anonymized .fif files, with stimulus onsets imported from .evt files.",
+  "description": "Magnetoencephalography (MEG) recordings of cortical responses to monaural pure-tone stimulation (500, 1000, 2000 and 4000 Hz at 70 dB SPL) in 12 participants with chronic bilateral tinnitus and 10 normal-hearing controls. Tinnitus participants were recorded longitudinally at baseline and at weeks 5, 10, 20 and 30 of a 30-week acoustic tinnitus treatment program, enabling study of treatment-related cortical reorganisation. The BIDS conversion contains 136 header-anonymized recordings derived from a Dryad deposit.",
+  "methods_description": "Whole-head continuous MEG was recorded at 1000 Hz with a 160-channel KIT-Macquarie axial gradiometer system (0.03-200 Hz acquisition bandpass). Pure tones were presented monaurally through insert tube phones at 70 dB SPL. Controls were recorded in one baseline session, and tinnitus participants in five sessions across 30 weeks, with stimulus onsets imported from event files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,9 +13,7 @@
   },
   "keywords": [
     {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+      "term": "MEG"
     },
     {
       "term": "Tinnitus",
@@ -23,10 +21,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D014012"
     },
     {
-      "term": "MEG"
+      "term": "auditory cortex"
     },
     {
-      "term": "auditory cortex plasticity"
+      "term": "cortical reorganisation"
     },
     {
       "term": "pure-tone stimulation"
@@ -70,7 +68,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "e218868e4f33ba7d3eae48efadd7adcd8800a10223184c01866509a335fb7ff3"
+  "source_hash": "4094c711a703176ba16327c91baac95f58212b52477a8db1150f4a78c1f1574e"
 }
