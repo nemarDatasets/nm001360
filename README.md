@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001360-blue)](https://doi.org/10.82901/nemar.nm001360)
+
 # Data from: Cortical reorganisation during a 30-week tinnitus treatment program
 
 ## Overview
